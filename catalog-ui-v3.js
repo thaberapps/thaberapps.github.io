@@ -6,7 +6,7 @@ let fromD1=false;
 function pull(){try{const c=new AbortController();const t=setTimeout(()=>c.abort(),3500);return fetch(API+'/api/catalog',{cache:'no-store',signal:c.signal}).then(r=>r.ok?r.json():null).finally(()=>clearTimeout(t))}catch(e){return Promise.resolve(null)}}
 
 const labels={own:'تطبيقاتنا',study:'أدوات المذاكرة',general:'أدوات عامة'};
-const blurbs={own:'أربع أدوات من عندنا، وكل واحدة ليها صفحة وتحميل.',study:'تطبيقات تساعدك تراجع وتحل وتفهم أسرع.',general:'أدوات بتسهّل يومك برّه المذاكرة كمان.'};
+const blurbs={own:'أدوات من عندنا، وكل واحدة ليها صفحة وتحميل.',study:'تطبيقات تساعدك تراجع وتحل وتفهم أسرع.',general:'أدوات بتسهّل يومك برّه المذاكرة كمان.'};
 const marks={own:'★',study:'▤',general:'✦'};
 const groups=['own','study','general'];
 const token=s=>String(s??'').toLowerCase().trim().replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/[\u064b-\u065f\u0670]/g,'');
