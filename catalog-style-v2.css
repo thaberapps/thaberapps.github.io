@@ -14,3 +14,4 @@ html:not(.dark){--ground:#ccebd9;--paper:#fbfff8;--line:#adcdb8;--deep:#122e22;-
 .directory-title,.directory-title a,.directory-meta span,.directory-action,.small-card,.tool-card h3,.video-card h3{word-break:normal;overflow-wrap:normal;hyphens:none}
 .directory-title{text-wrap:balance}.directory-title a{min-width:0;max-width:100%}.directory-icon{max-width:100%}.meta bdi{white-space:nowrap}.directory-meta span[dir=ltr]{white-space:nowrap}
 @media(max-width:520px){.directory-grid,.grid{--card-min:166px}.small-grid,.tools-grid{--card-min:164px}.video-grid{--card-min:220px}}
+.directory-early{margin-top:7px;color:var(--copy);font-size:13.5px;line-height:1.6}.early-note{margin-top:10px;color:var(--copy);font-size:14.5px;line-height:1.75;max-width:70ch}
